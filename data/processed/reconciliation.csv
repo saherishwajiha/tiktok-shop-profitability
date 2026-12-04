@@ -1,0 +1,5 @@
+check,calculated,expected,passed
+Line records vs statement totals,11486.6,11486.6,True
+Paid statements vs bank payments,11481.91,11481.91,True
+Net sales + shipping + fees + adjustments,11486.6,11486.6,True
+Statements with a mismatch (count),0.0,0.0,True
